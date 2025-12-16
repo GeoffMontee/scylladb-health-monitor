@@ -1,0 +1,10 @@
+# ScyllaDB Health Monitor Dependencies
+
+# Required: ScyllaDB Python driver for cluster discovery
+# scylla-driver is a fork of cassandra-driver optimized for ScyllaDB
+# with shard-aware routing and other ScyllaDB-specific features
+scylla-driver>=3.26.0
+
+# For development/testing
+# pytest>=7.0.0
+# pytest-asyncio>=0.20.0
